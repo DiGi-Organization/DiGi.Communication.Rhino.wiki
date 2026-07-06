@@ -1,5 +1,3 @@
-# DiGi.Communication.Rhino Wiki
-
 Rhino-specific wrapper for the DiGi.Communication networking layer, allowing Rhino clients to communicate with external services and backend calculation APIs.
 
 * **Target Framework:** `net10.0-windows`
