@@ -2,6 +2,8 @@
 
 Rhino-specific wrapper for the DiGi.Communication networking layer, allowing Rhino clients to communicate with external services and backend calculation APIs.
 
+* **Target Framework:** `net10.0-windows`
+
 ### 🔗 Dependencies
 *   [DiGi.Communication](https://github.com/ZiolkowskiJakub/DiGi.Communication/wiki)
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
